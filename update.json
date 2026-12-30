@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "asset": "Spotify.Clean.Setup.exe",
+  "sha256": "5f9f30f46797a54e7dffee2dea2cf11687447ca748ab0c01538c784547bec1ad",
+  "size": 119447552,
+  "notes": "Spotify Clean 2.0.0: atualizacao automatica segura com validacao SHA-256 e rollback, protecao de integridade, bloqueio de atualizacoes do player e melhorias no player.",
+  "mod": {
+    "version": "1.2.1",
+    "js": {
+      "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/spotify-clean.js",
+      "sha256": "641201d122280553e2d8596d816987c0a2bff19e61acedbad10b50f0be2151cc",
+      "size": 120408
+    },
+    "css": {
+      "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/spotify-clean.css",
+      "sha256": "dfc13f83f0801b0649bab8735dd51c973fc3afb4ebe9c141bffe31068e90049a",
+      "size": 101231
+    }
+  },
+  "files": []
+}
