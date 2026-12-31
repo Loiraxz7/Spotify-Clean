@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "asset": "Spotify.Clean.Setup.exe",
-  "sha256": "5f9f30f46797a54e7dffee2dea2cf11687447ca748ab0c01538c784547bec1ad",
-  "size": 119447552,
-  "notes": "Spotify Clean 2.0.0: atualizacao automatica segura com validacao SHA-256 e rollback, protecao de integridade, bloqueio de atualizacoes do player e melhorias no player.",
+  "sha256": "589fcf9b97d53ede53235e780db07789c886124768cab4932b294c642d8de45c",
+  "size": 119448576,
+  "notes": "Spotify Clean 2.1.0: modo de baixo consumo de RAM (menos processos, heap do player reduzido e limpeza inteligente em segundo plano/bandeja, ficando tipicamente entre 50 e 70 MB), mantendo o player estavel em primeiro plano; atualizacao automatica segura com SHA-256 e rollback, protecao de integridade e mod visual 1.2.1.",
   "mod": {
     "version": "1.2.1",
     "js": {
@@ -17,5 +17,12 @@
       "size": 101231
     }
   },
-  "files": []
+  "files": [
+    {
+      "path": "Spotify Clean.exe",
+      "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/SpotifyClean.exe",
+      "sha256": "d5a3a4bfea201fabdbf32f155299131affcd80468514df7297eeea7c389f7cd5",
+      "size": 242176
+    }
+  ]
 }
