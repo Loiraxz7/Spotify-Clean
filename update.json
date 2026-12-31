@@ -1,9 +1,9 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "asset": "Spotify.Clean.Setup.exe",
-  "sha256": "b1386f79eda6a07c1444bcd62b4bf8433c64eba61db2a24fe41dba27696b49c1",
-  "size": 119451136,
-  "notes": "Spotify Clean 2.1.2: corrige a pesquisa do Spotify, que mostrava 'Something went wrong' ao buscar musicas. O cliente antigo nao reconhecia os novos tipos de chip (VIDEOS/AUTHORS/PODCAST_CHAPTERS) devolvidos pela API e quebrava a rota /search com TypeError; agora tipos desconhecidos sao ignorados. Mantem a correcao do Discord da 2.1.1, o modo de baixo consumo, o auto-update seguro com SHA-256, health-check e rollback, a protecao de integridade e o mod visual 1.2.1.",
+  "sha256": "dce685b6f39b94250232161cbeaaa36b96d4706f7266355ed78e81f87a9a7c42",
+  "size": 119452160,
+  "notes": "Spotify Clean 2.1.3: corrige a perda da posicao da musica ao pausar, fechar o Spotify Clean por completo pelo menu Sair e abrir de novo (a faixa voltava ao inicio). O launcher agora pede o fechamento gracioso do Spotify (WM_CLOSE) e aguarda o app gravar a faixa e a posicao antes de encerrar, em vez de matar o processo a forca; o hook de fechamento foi ajustado para liberar esse fechamento real. O launcher voltou a ser compilado em x86 para o hook funcionar com o Spotify de 32 bits (corrige o erro LoadLibrary 193). Mantem a verificacao unica do Discord em segundo plano, o auto-update seguro com SHA-256, health-check e rollback, a protecao de integridade e o mod visual 1.2.1.",
   "mod": {
     "version": "1.2.1",
     "js": {
@@ -27,8 +27,8 @@
     {
       "path": "Spotify Clean.exe",
       "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/SpotifyClean.exe",
-      "sha256": "d12e2db05fba993957ace5dfb4cc8b972060494533d3a670563756c0aef7869a",
-      "size": 247296
+      "sha256": "aab9732665f11340f6c07edf62dd16cf816c79224fa53f5f3e437d05ebdaed81",
+      "size": 249856
     }
   ]
 }
