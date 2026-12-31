@@ -1,9 +1,9 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "asset": "Spotify.Clean.Setup.exe",
-  "sha256": "4223577a6f85c6ab565738d63aba9f12d5ca8687f260642826eb1e9421f55e94",
+  "sha256": "b1386f79eda6a07c1444bcd62b4bf8433c64eba61db2a24fe41dba27696b49c1",
   "size": 119451136,
-  "notes": "Spotify Clean 2.1.1: correcao da verificacao do Discord (confirma membros pendentes de regras/verificacao, procura outras contas salvas no mesmo cliente e nao acusa 'fora do servidor' em erro de rede/API; mostra a conta detectada na tela de bloqueio); mantem modo de baixo consumo, auto-update seguro com SHA-256 e rollback, protecao de integridade e mod visual 1.2.1.",
+  "notes": "Spotify Clean 2.1.2: corrige a pesquisa do Spotify, que mostrava 'Something went wrong' ao buscar musicas. O cliente antigo nao reconhecia os novos tipos de chip (VIDEOS/AUTHORS/PODCAST_CHAPTERS) devolvidos pela API e quebrava a rota /search com TypeError; agora tipos desconhecidos sao ignorados. Mantem a correcao do Discord da 2.1.1, o modo de baixo consumo, o auto-update seguro com SHA-256, health-check e rollback, a protecao de integridade e o mod visual 1.2.1.",
   "mod": {
     "version": "1.2.1",
     "js": {
@@ -19,9 +19,15 @@
   },
   "files": [
     {
+      "path": "App/Apps/xpui.spa",
+      "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/xpui.spa",
+      "sha256": "b58cdafeb33dd9f85e72819e8927aaba2b26d6b1974520ef6fd5c047b9394b8e",
+      "size": 8063983
+    },
+    {
       "path": "Spotify Clean.exe",
       "url": "https://raw.githubusercontent.com/Loiraxz7/Spotify-Clean/main/files/SpotifyClean.exe",
-      "sha256": "e12c40dcaa6170a5ba7dfc47b1fe68e07348ed1d8cca55bba1d48a7da306c403",
+      "sha256": "d12e2db05fba993957ace5dfb4cc8b972060494533d3a670563756c0aef7869a",
       "size": 247296
     }
   ]
